@@ -47,7 +47,7 @@ dependencies:
   # Audio
   audioplayers: ^6.8.1
 
-  material_ui: ^1.11.1
+  material_ui: ^1.14.0
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -60,7 +60,7 @@ dev_dependencies:
   flutter_lints: ^6.0.0
   
   # Code generation
-  build_runner: ^2.17.1
+  build_runner: ^2.17.2
   freezed: ^4.0.3
   json_serializable: ^6.15.2
 
